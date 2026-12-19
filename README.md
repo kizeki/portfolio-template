@@ -17,11 +17,11 @@ Open `index.html` in a browser. The site has no build step or package dependenci
 
 ## Publish with GitHub Pages
 
-1. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**.
-2. Push a commit to the `main` branch, or manually run the **Deploy portfolio to GitHub Pages** workflow from the **Actions** tab.
-3. After the workflow succeeds, visit https://kizeki.github.io/portfolio-template/.
+1. In the repository, open **Settings → Pages**.
+2. Set the source to **Deploy from a branch**, select `main` and the `/(root)` folder, then save.
+3. GitHub Pages publishes the site from the root of `main`. Visit https://kizeki.github.io/portfolio-template/ after the deployment completes.
 
-The workflow publishes `index.html`, `style.css`, and `script.js` directly; no build is required.
+No build step or GitHub Actions workflow is needed.
 
 ## Customize
 
