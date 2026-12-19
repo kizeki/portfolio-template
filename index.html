@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Alex Morgan is a web developer creating accessible, thoughtful digital experiences. Explore selected projects, skills, and get in touch.">
+  <meta name="theme-color" content="#101820">
+  <title>Alex Morgan — Web Developer</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Alex Morgan, home">AM<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-navigation" class="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Available for select projects</p>
+        <h1 id="hero-title">Building for<br>the <span>better web.</span></h1>
+        <p class="hero-intro">I'm Alex Morgan, a web developer who turns thoughtful ideas into fast, accessible digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+        <div class="hero-sun"></div>
+        <div class="hero-card"><span>DESIGN</span><span class="card-cross">+</span><span>DEVELOPMENT</span></div>
+        <p class="hero-note">Curious by nature.<br>Intentional by design.</p>
+      </div>
+      <a class="scroll-cue" href="#about"><span aria-hidden="true">↓</span> Scroll to explore</a>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about" aria-labelledby="about-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 / A little about me</p>
+        <h2 id="about-title">Good work starts<br>with <span>good questions.</span></h2>
+      </div>
+      <div class="about-copy">
+        <p class="about-lead">I build useful things for the web, with a balance of curiosity, craft, and care.</p>
+        <p>For the past five years, I've partnered with small teams and ambitious founders to bring digital products to life. I love making complex things feel simple—from the first sketch to the last line of code.</p>
+        <p>When I'm away from my keyboard, you'll find me trying a new coffee spot, taking too many photos on a long walk, or learning something just for fun.</p>
+        <a class="text-link" href="#contact">A bit more about working together <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="projects section-pad" id="projects" aria-labelledby="projects-title">
+      <div class="section-wrap">
+        <div class="projects-heading">
+          <div class="section-heading">
+            <p class="eyebrow">02 / Selected work</p>
+            <h2 id="projects-title">Made with <span>intention.</span></h2>
+          </div>
+          <p class="projects-intro">A few favorite collaborations, made to solve real problems and leave a lasting impression.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web design</button>
+          <button class="filter-button" type="button" data-filter="development" aria-pressed="false">Development</button>
+        </div>
+        <div class="project-grid" aria-live="polite">
+          <article class="project-card" data-category="web">
+            <figure class="project-figure">
+              <button class="project-image-button" type="button" data-image="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85" data-alt="Sunlit creative studio with a long shared worktable and modern chairs" aria-label="View larger image: Northstar Studio">
+                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Sunlit creative studio with a long shared worktable and modern chairs" width="900" height="650" loading="lazy">
+                <span class="image-hint" aria-hidden="true">View project ↗</span>
+              </button>
+              <figcaption class="project-caption">
+                <div><h3>Northstar Studio</h3><p>Brand &amp; digital experience</p></div>
+                <span class="project-year">2025</span>
+              </figcaption>
+            </figure>
+            <p class="project-description">Built a responsive studio website with reusable page sections, an accessible project gallery, and clear paths to get in touch. Optimized imagery and page structure for faster loading and search visibility.</p>
+            <ul class="project-tags" aria-label="Project skills"><li>Web design</li><li>Strategy</li></ul>
+          </article>
+          <article class="project-card" data-category="development">
+            <figure class="project-figure">
+              <button class="project-image-button" type="button" data-image="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1800&q=85" data-alt="Shop owner carefully packing a customer order at the counter" aria-label="View larger image: Goodgoods Market">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80" alt="Shop owner carefully packing a customer order at the counter" width="900" height="650" loading="lazy">
+                <span class="image-hint" aria-hidden="true">View project ↗</span>
+              </button>
+              <figcaption class="project-caption">
+                <div><h3>Goodgoods Market</h3><p>Independent shop, online</p></div>
+                <span class="project-year">2024</span>
+              </figcaption>
+            </figure>
+            <p class="project-description">Developed a mobile-first storefront with searchable product listings, reusable product cards, and a streamlined shopping flow. Used semantic HTML and performance-minded image loading to keep browsing smooth on any device.</p>
+            <ul class="project-tags" aria-label="Project skills"><li>Development</li><li>E-commerce</li></ul>
+          </article>
+          <article class="project-card" data-category="web">
+            <figure class="project-figure">
+              <button class="project-image-button" type="button" data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85" data-alt="Golden evening light falling over a quiet mountain landscape" aria-label="View larger image: Open Field Journal">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Golden evening light falling over a quiet mountain landscape" width="900" height="650" loading="lazy">
+                <span class="image-hint" aria-hidden="true">View project ↗</span>
+              </button>
+              <figcaption class="project-caption">
+                <div><h3>Open Field Journal</h3><p>A journal for the outdoors</p></div>
+                <span class="project-year">2024</span>
+              </figcaption>
+            </figure>
+            <p class="project-description">Designed and developed an editorial site with accessible reading layouts, responsive typography, and category navigation. Built lightweight article templates with clear metadata to make stories easier to discover and enjoy.</p>
+            <ul class="project-tags" aria-label="Project skills"><li>Web design</li><li>Accessibility</li></ul>
+          </article>
+        </div>
+        <p class="no-projects" hidden>No projects match that filter.</p>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-pad" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <p class="eyebrow">03 / The toolkit</p>
+        <h2 id="skills-title">The right tools<br>for <span>the job.</span></h2>
+      </div>
+      <div class="skills-content">
+        <p>I like keeping things clear, dependable, and a little bit delightful. Here's what I bring to a project:</p>
+        <ul class="skill-list">
+          <li><span>01</span>HTML, CSS &amp; accessible UI</li>
+          <li><span>02</span>JavaScript &amp; TypeScript</li>
+          <li><span>03</span>React &amp; modern frameworks</li>
+          <li><span>04</span>Responsive web design</li>
+          <li><span>05</span>Performance &amp; SEO</li>
+          <li><span>06</span>Prototyping &amp; collaboration</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+      <div class="contact-layout section-wrap">
+        <div class="contact-copy">
+          <p class="eyebrow">04 / Your turn</p>
+          <h2 id="contact-title">Have a good<br>one in <span>mind?</span></h2>
+          <p>Tell me what you're thinking. Big plans, small questions, or just a hello—my inbox is open.</p>
+          <a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="name-error">
+            <span class="field-error" id="name-error" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <span class="field-error" id="email-error" aria-live="polite"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">A little about your project</label>
+            <textarea id="message" name="message" rows="4" required minlength="10" aria-describedby="message-error"></textarea>
+            <span class="field-error" id="message-error" aria-live="polite"></span>
+          </div>
+          <div class="form-actions">
+            <button class="button button-primary submit-button" type="submit">Send your message <span aria-hidden="true">↗</span></button>
+            <button class="button button-secondary" type="reset">Reset</button>
+          </div>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-wrap footer-inner">
+      <a class="wordmark" href="#home" aria-label="Alex Morgan, back to top">AM<span>.</span></a>
+      <p>Designed &amp; built with care <span aria-hidden="true">©</span> <span id="current-year">2025</span> Alex Morgan</p>
+      <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project image preview" aria-hidden="true" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+    <img class="lightbox-image" src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+</body>
+</html>
